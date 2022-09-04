@@ -32,6 +32,13 @@ Once you have highlighted a set of segments, you can then use 'Show Segments' to
 
 The other Display options are fairly explanatory.
 
+# save your state.
+
+Download Data - downloads a data.json.gz with your current data including highlights (but not display configuration).
+
+The downloaded file may be dropped into a fresh session to restore your state/analysis.
+
+
 # ideas about use
 
 if you have two segment lists from person A and person B who are related:
