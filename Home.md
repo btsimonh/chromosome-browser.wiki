@@ -22,13 +22,15 @@ Right clicking on a segement allows you to highlight ALL segments for that 'kit'
 
 Right clicking on a segement allows you to un-highlight ALL segments for that 'kit' and ALL segments which intersect with that kit except for segments from the first loaded kit.
 
+You can also highlight or unhighlight just complete kits, or just segments which intersect with a single segment, or indeed ALL segments.
+
 In this way, with a few clicks, you can highlight segments which belong to kits you may be interested in, and un-highlight segments from you are not interested in today.
 
 Right click also gives other options, like direct Ancestry member search, direct view tree in myHeritage, and direct review match in myHeritage.
 
 # Display
 
-If you have loaded multiple segment lists, then likely you will want to select Active Kit to 'all' or 'both'.  'all' shows segments from all loaded data.  'both' shows only segments from kits which appear in both the loaded segment lists.
+If you have loaded multiple segment lists, then likely you will want to select Active Kit to 'all' or 'common'.  'all' shows segments from all loaded data.  'common' shows only segments from kits which appear in both the loaded segment lists.
 
 Once you have highlighted a set of segments, you can then use 'Show Segments' to show only the highlighted segments.
 
