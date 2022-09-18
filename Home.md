@@ -22,9 +22,11 @@ Edit notes about the data as required.
 
 Click on Save or Save As to save the combined data as a file on your computer.
 
-Note that with a Matches List, you will be able to visit myHeritage trees directly, as this congtains links to their tree.  The tree person count is also available, and appears in the hover data, and segments for kits which have trees are marked with a (very small) star in the browser.
+Note that with a Matches List, you will be able to visit myHeritage trees directly, as this contains links to their tree.  The tree person count is also available, and appears in the hover data, and segments for kits which have trees are marked with a (very small) star in the browser.
 
 If you want to clear the data to start again or look at different data, simple refresh the page.
+
+At this point I would normally go to `Display` and select `Active kit` to be `common-xxx-yyy`, showing only segments belonging to kits from the matches which are common to both source kits for which you have segment data.
 
 # Segment/kit information
 
