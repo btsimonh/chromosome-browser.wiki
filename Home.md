@@ -16,6 +16,8 @@ Download and unzip the segment data, drop the segment data into the first drop b
 
 Download a matches list if you want to access trees direct from within the chromsome browser, and drop in the same box.
 
+(multiple files can be dropped together...).
+
 Edit notes about the data as required.
 
 Click on Save or Save As to save the combined data as a file on your computer.
