@@ -16,9 +16,11 @@ Download and unzip the segment data, drop the segment data into the first drop b
 
 Download a matches list if you want to access trees direct from within the chromsome browser, and drop in the same box.
 
-Edit notes about the data as requied.
+Edit notes about the data as required.
 
 Click on Save or Save As to save the combined data as a file on your computer.
+
+Note that with a Matches List, you will be able to visit myHeritage trees directly, as this congtains links to their tree.  The tree person count is also available, and appears in the hover data, and segments for kits which have trees are marked with a (very small) star in the browser.
 
 # Segment/kit information
 
