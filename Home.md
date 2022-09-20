@@ -6,33 +6,50 @@ Although you can load three, certain features are tuned to two sets.
 
 I have my own segment data (downloaded from myHeritage) and my distant cousin's segment data, also downloaded from myHeritage (both tests were done with Ancestry and uploaded).
 
-By loading both segment sets into the browser, we can see how or common matches relate.
+By loading both segment sets into the browser, we can see how our common matches relate.
 
 All data is processed in the browser, not on any server.
 
 # Basic operation:
 
-Download and unzip the segment data, drop the segment data into the first drop box. (may take a few seconds).
+Loading data:
 
-Download a matches list if you want to access trees direct from within the chromsome browser, and drop in the same box.
+![image](https://user-images.githubusercontent.com/3137332/191193553-95cb28dd-07ed-47eb-8ffe-94bfbd2fcd48.png)
 
-(multiple files can be dropped together...).
+Download and unzip the segment data, drop the segment data (e.g. `Your Name DNA Matches shared segments August 23 2022-yy-xxxxxx.csv`) into the first drop box. (may take a few seconds).
 
-Edit notes about the data as required.
+Download and unzip a matches list if you want to access trees direct from within the chromosome browser (e.g. `Your Name DNA Matches list August 14 2022-yy-xxxxxx.csv`), and drop in the same box.
 
-Click on Save or Save As to save the combined data as a file on your computer.
+(multiple files can be dropped together... and if you have the segments list of someone to compare to to drop as well, even better).
 
-Note that with a Matches List, you will be able to visit myHeritage trees directly, as this contains links to their tree.  The tree person count is also available, and appears in the hover data, and segments for kits which have trees are marked with a (very small) star in the browser.
+Edit notes about the data as required (notes will pre-populate with the filenames of dropped files).
+
+If you are not in the UK, enter your Ancestry hostname now.
+
+Click on Save or SaveAs to save the combined data as a file on your computer.
+
+Note that with a Matches List, you will be able to visit myHeritage trees directly, as this contains links to their tree.  The tree person count is also available, and appears in the hover data, and segments for kits which have trees are marked with a # sign in the browser.
 
 If you want to clear the data to start again or look at different data, simple refresh the page.
 
-At this point I would normally go to `Display` and select `Active kit` to be `common-xxx-yyy`, showing only segments belonging to kits from the matches which are common to both source kits for which you have segment data.
+For use with two segment lists, at this point I would normally go to `Display` and select `Active kit` to be `common-xxx-yyy`, showing only segments belonging to kits from the matches which are common to both source kits for which you have segment data.
+
+![image](https://user-images.githubusercontent.com/3137332/191194130-da1fff28-a4d2-4e36-86c8-3b562b7fd836.png)
+
 
 # Segment/kit information
 
 Click on a segment to bring up the kit/segment details and operations dialog.
 
-Here you can make notes against a kit (e.g. paste a link to an Ancestry tree, for example).  
+![image](https://user-images.githubusercontent.com/3137332/191194621-861024d0-5d31-4e80-b38e-96c201208220.png)
+
+Here you can make notes against a kit (e.g. paste a link to an Ancestry tree, for example).
+
+If you can establish an Ancestry kit ID, you can enter it here for added Ancestry links functionality.
+
+If you can establish a GEDMatch kit ID, you can enter it here for reference.
+
+
 
 You can also perform various highlighting/un-highlighting operations:
 
