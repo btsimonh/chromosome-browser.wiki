@@ -65,7 +65,9 @@ You can also perform various highlighting/un-highlighting operations:
 
 In this way, with a few clicks, you can highlight segments which belong to kits you may be interested in, and un-highlight segments which you are not interested in today.
 
-You can also request direct Ancestry member search, direct view tree in myHeritage, and direct review match in myHeritage.
+myHeritage link features: view tree, review match.
+
+Ancestry links: Member Search, Matches Name search, Matches Surname search (links next to surnames). (Matches search and Matches Surnames search requires that you enter an Ancestry kit ID for the source kit).
 
 # Display
 
@@ -73,11 +75,13 @@ If you have loaded multiple segment lists, then likely you will want to select '
 
 Once you have highlighted a set of segments, you can then use 'Show Segments' to show only the highlighted segments.
 
+(Note: if you change highlighting, you may need to swap 'Show segments' back and forth to hide unhighlighted segments again).
+
 The other Display options are fairly explanatory.
 
 # save your state.
 
-Click on Save or SaveAs to save the data and state of ChromBrowser.
+Click on Save or SaveAs to save the data and state of ChromBrowser.  It saves as a .gz compressed file containing a .json.
 
 The saved file may be dropped into a fresh session to restore your state/analysis, or the last file used may be loaded by clicking `Load last file`
 
