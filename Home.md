@@ -24,7 +24,7 @@ Download and unzip a matches list if you want to access trees direct from within
 
 Edit notes about the data as required (notes will pre-populate with the filenames of dropped files).
 
-If you are not in the UK, enter your Ancestry hostname now.
+If you are not in the UK, enter your Ancestry hostname now (e.g. www.ancestry.com for the us, www.ancestry.com.au for Aus).
 
 Click on Save or SaveAs to save the combined data as a file on your computer.
 
@@ -35,6 +35,8 @@ If you want to clear the data to start again or look at different data, simple r
 For use with two segment lists, at this point I would normally go to `Display` and select `Active kit` to be `common-xxx-yyy`, showing only segments belonging to kits from the matches which are common to both source kits for which you have segment data.
 
 ![image](https://user-images.githubusercontent.com/3137332/191194130-da1fff28-a4d2-4e36-86c8-3b562b7fd836.png)
+
+If you want to access advanced Ancestry features like searching your matches for surnames, In the Data page, enter ancestry DNA kit IDs against the source kits.
 
 
 # Segment/kit information
@@ -83,7 +85,7 @@ The other Display options are fairly explanatory.
 
 Click on Save or SaveAs to save the data and state of ChromBrowser.  It saves as a .gz compressed file containing a .json.
 
-The saved file may be dropped into a fresh session to restore your state/analysis, or the last file used may be loaded by clicking `Load last file`
+The saved file may be dropped into a fresh session to restore your state/analysis, or a recent file may be loaded by clicking on the relevant button in the Data menu.
 
 # ideas about use
 
